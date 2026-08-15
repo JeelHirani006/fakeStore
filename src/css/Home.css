@@ -1,0 +1,6 @@
+.product-card:hover{
+    transform: scale(1.04);
+}
+.product-card{
+    transition: transform 0.1s;
+}
