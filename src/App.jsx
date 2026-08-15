@@ -11,10 +11,10 @@ function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route index path="/login" element={<Login/>} />
-        
+        <Route  path="/login" element={<Login/>} />
         <Route  path="/" element={<Header/>}>
-          <Route index path="/home" element={<Home/>} />
+          <Route index  element={<Home/>} />
+          <Route path="/home" element={<Home/>} />
           <Route path="/product/:id" element={<ProductById/>} />
           <Route path="/category/:category" element={<Category/>} />
           <Route path="/search/:searchqr" element={<Search/>} />       
