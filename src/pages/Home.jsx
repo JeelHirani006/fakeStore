@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import Header from '../componants/header'
+import Header from '../componants/Header'
 import CategoryBar from '../componants/categoryBar/CategoryBar'
 import { useQuery, useQueryClient } from '@tanstack/react-query'
 import ProductCard from '../componants/ProductCard'

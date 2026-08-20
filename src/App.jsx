@@ -1,9 +1,9 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom"
 import ProductById from "./pages/ProductById"
-import Header from "./componants/header"
+import Header from "./componants/Header"
 import Home from"./pages/Home"
 import Category from "./pages/Category"
-import Search from "./pages/search"
+import Search from "./pages/Search"
 import Login from "./pages/Login"
 import Profile from "./pages/Profile"
 
