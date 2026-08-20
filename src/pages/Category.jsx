@@ -2,7 +2,7 @@ import React from 'react'
 import ProductBanner from '../componants/ProductBanner'
 import { Link, useParams, useSearchParams } from 'react-router-dom'
 import { useQuery } from '@tanstack/react-query'
-import SortPalet from '../componants/sortPalet';
+import SortPalet from '../componants/SortPalet';
 
 function Category() {
   const { category } = useParams()
