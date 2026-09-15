@@ -56,7 +56,7 @@ function Search() {
                     <div className='col'>
                         {
                             data.products.map((product) => (
-                                <Link key={product.id} to={`/product/${product.id}`} className='text-decoration-none text-black' key={product.id}>
+                                <Link key={product.id} to={`/product/${product.id}`} className='text-decoration-none text-black' >
                                     <ProductBanner
                                         brand={product.brand}
                                         discountPercentage={product.discountPercentage}
